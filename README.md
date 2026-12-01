@@ -26,6 +26,10 @@ Tallowmere Health is a fictional regional health system of about 1,200 staff, wi
 
 Every folder has its own README covering the problem, what I produced, the frameworks used, the judgment calls I made, and what I would do differently with real data or system access.
 
+## How I work
+
+I use AI tools for formatting, research support, and critique. The analysis, risk judgments, and conclusions are my own.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jordanbrownpmp)
