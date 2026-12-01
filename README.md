@@ -1,2 +1,31 @@
-# healthcare-ai-grc
-Healthcare AI governance portfolio: risk assessments, vendor reviews and control crosswalks for a fictional health system (Tallowmere Health).
+# Healthcare AI Governance Portfolio
+
+Program manager (PMP) moving into healthcare compliance and AI governance. I created this portfolio as a living archive of my learning and work. What you see here are the methods I would bring to your team or health system, carried through to finished products. 
+
+My path here runs through federal grant compliance, where I learned that federal dollars only reach people when someone builds processes that hold up. I want to bring that expertise to the people with the least say in how AI is built and brought into healthcare, so that innovation includes and supports the least advantaged among us.
+
+**Disclaimer:** Tallowmere Health is a fictional organization. All data is synthetic or public. This is educational work, not an assurance opinion or legal advice.
+
+## About Tallowmere Health (fictional)
+
+Tallowmere Health is a fictional regional health system of about 1,200 staff, with hospital, primary care and behavioral health services. Like many health systems, it is adopting AI tools faster than it can govern them. Each artifact below takes on one part of that problem.
+
+## Artifacts
+
+| # | Artifact | What it shows | Status |
+|---|---|---|---|
+| 1 | [AI inventory, lifecycle map and model card](01-ai-inventory/) | Inventorying AI systems and locating where risk enters | In progress |
+| 2 | Impact assessment and risk register | Assessing and prioritizing AI risk | Planned |
+| 3 | Third-party AI vendor risk assessment | Due diligence on a vendor tool that handles patient data | Planned |
+| 4 | Controls crosswalk | Turning regulation (HIPAA, NIST AI RMF, ISO/IEC 42001) into testable controls | Planned |
+| 5 | AI governance implementation plan | Running a governance rollout as a project | Planned |
+| 6 | Fairness testing notebook and evidence memo | Judging whether test evidence supports a vendor's claim | Planned |
+| 7 | Internal audit package | Planning, evidencing and reporting an assurance engagement | Planned |
+
+## How each artifact is organized
+
+Every folder has its own README covering the problem, what I produced, the frameworks used, the judgment calls I made, and what I would do differently with real data or system access.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jordanbrownpmp)
