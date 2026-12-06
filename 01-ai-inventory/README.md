@@ -11,22 +11,47 @@ Tallowmere Health (fictional) uses four AI systems across care management, clini
 3. Behavioral health intake chatbot: collects intake answers and routes patients to a recommended level of care.
 4. Resume-screening tool: scores job applicants against job descriptions.
 
-No one has a single view of what these systems do, what data they touch, who reviews their outputs, or who gets hurt when they fail. An organization can't govern AI it hasn't inventoried, so this is a critical first step.
+No one has a single view of what these systems do, what data they touch, who reviews their outputs, or who gets hurt when they fail. An organization can't govern AI it hasn't inventoried, so this is a critical first step. Once systems are inventoried, they need to be rated, so the riskiest get attention first.
+
+## Scenario assumptions
+
+Tallowmere is a private Maryland health system that participates in Medicare, so Section 1557 and Maryland's all-party consent law apply. Each rating also depends on how the system is actually used, for example who reviews which outputs. These facts are listed in the rubric's scenario assumptions. If one changes, the rating may change.
+
+## Method
+1. Inventory each system: owner, purpose, data, the decision it supports, who acts on it, whether a person reviews it, and how it fails.
+2. Rate each system Low, Medium or High on five criteria: clinical impact, autonomy, vulnerability of the people affected, reversibility and regulatory exposure. Its tier is its highest rating, so one serious risk can't be averaged away.
+3. Test the rubric on two lower-risk systems (an operating room scheduler and a supply forecaster) to check that it separates systems rather than rating everything High.
+4. Write a one-line rationale for every rating, so another reviewer can check it.
+
+## Framework alignment
+
+Each criterion is anchored to an existing framework, and the binding laws are kept separate from benchmarks. Full list with links in the rubric.
+
+- Clinical impact: IMDRF's software risk framework (N12, N81)
+- Autonomy: human-in-, on- and out-of-the-loop, as defined by Australia's Digital Transformation Agency
+- Vulnerability: Section 1557's protected characteristics
+- Reversibility: Canada's Algorithmic Impact Assessment and AHRQ's harm scale
+- Regulatory exposure: HIPAA, Section 1557, FDA clinical decision support guidance, 42 CFR Part 2, Maryland's Wiretap Act and Title VII, with OMB M-25-21 and the EU AI Act as benchmarks only
 
 ## What I produced
 
 - [inventory.csv](inventory.csv): for each AI system, I documented its source, owner, purpose, data used, whether it handles protected health information (PHI), the decision it supports, who acts on it, human review, who is affected, main failure mode and a risk tier with reasoning.
+- tiering-rubric.md: the rubric, the test set, and a rationale for every rating.
 - Lifecycle map of the readmission model *(coming soon)*
-- Model card for the readmission model *(coming soon)*
 
 ## What I added beyond the standard approach
 
-- I added a "main failure mode" column. Standard inventories ask whether a system is risky, not how it fails. The four systems here fail in different ways (missing people who need help, recording things inaccurately, routing people wrong), which is necessary information for determining risk, who has the potential to be affected, and an appropriate solution.
+- I added a "main failure mode" column, borrowing from failure mode analysis. Basic inventories often record whether a system is risky, not how it fails. The four systems here fail in different ways (missing people who need help, recording things inaccurately, routing people wrong), which is necessary information for determining risk, who has the potential to be affected, and an appropriate solution.
 - I recorded how each system really works, not how it's supposed to. Every system has an intended process and a real one, shaped by staffing, workplace culture and workload. My answers reflect the real implementation. For example, the readmission model's outputs are reviewed only for flagged patients, so patients the model misses are never seen by anyone, and the review covers the wrong side of the risk.
-- I didn't treat human review as a complete safeguard. Clinicians sign every AI-drafted note, but review weakens when drafts look finished (automation bias), and reviewers can't catch errors that match their own blind spots.
+- I didn't treat human review as a complete safeguard. Clinicians sign every AI-drafted note, but review weakens when drafts look finished (automation bias), and reviewers can't catch errors that match their own blind spots.The rubric builds this in: review that's skimmed or rubber-stamped counts as Medium, not Low, and autonomy is rated by the part of the system that gets the least review.
+- I tested the rubric before trusting it, using lower-risk systems as a check, and recorded which criteria set each tier so two High systems can still be compared.
 
-## With real access, I would
+## Limitations and what I would do with real access
 
+- Reversibility combines permanence, severity and detection, so it pushes systems to High more often than the other criteria.
+- The vulnerability rule, which raises the rating for groups with documented unequal outcomes, didn't change any rating here and is untested.
+- I come from healthcare programs and grants, not clinical practice. The clinical ratings need a clinician's review.
+- Some sources are still marked "to verify" in the rubric.
 - Interview each system's business owner to confirm actual system utilization.
 - Request vendor documentation (model cards, validation studies, bias testing results) for the three vendor tools.
 - Check whether any other AI tools are in use without an owner or a record.
