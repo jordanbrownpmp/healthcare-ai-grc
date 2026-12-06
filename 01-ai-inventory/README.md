@@ -4,12 +4,14 @@
 
 ## The problem
 
-Tallowmere Health (fictional) uses four AI systems across care management, clinical documentation, behavioral health intake and hiring:
+Tallowmere Health (fictional) uses six AI systems across care management, clinical documentation, behavioral health intake, hiring, operating room scheduler, and a supply forecaster:
 
 1. Readmission risk model: flags recently discharged patients at high risk of readmission for care-management outreach.
 2. Ambient AI scribe: drafts clinical notes from recorded visit audio for clinician review.
 3. Behavioral health intake chatbot: collects intake answers and routes patients to a recommended level of care.
 4. Resume-screening tool: scores job applicants against job descriptions.
+5. Operating room scheduling optimizer: proposes how operating room time is allocated
+6. Supply demand forecaster: forecasts how much of each medical-surgical supply to order
 
 No one has a single view of what these systems do, what data they touch, who reviews their outputs, or who gets hurt when they fail. An organization can't govern AI it hasn't inventoried, so this is a critical first step. Once systems are inventoried, they need to be rated, so the riskiest get attention first.
 
