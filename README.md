@@ -28,7 +28,7 @@ Every folder has its own README covering the problem, the scenario assumptions b
 
 ## How I work
 
-I use AI tools for formatting, research support, and critique. The analysis, risk judgments, and conclusions are my own.
+I use AI tools for formatting, research support, drafting, and critique. The analysis, risk judgments, and conclusions are my own.
 
 ## Contact
 
