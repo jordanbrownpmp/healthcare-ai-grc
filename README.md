@@ -14,8 +14,8 @@ Tallowmere Health is a fictional regional health system in Maryland, of about 1,
 
 | # | Artifact | What it shows | Status |
 |---|---|---|---|
-| 1 | [AI inventory, tiering rubric, and lifecycle map](01-ai-inventory/README.md) | Inventorying AI systems, rating their risk, and locating where risk enters | In progress |
-| 2 | Impact assessment and risk register | Assessing and prioritizing AI risk | Planned |
+| 1 | [AI inventory, tiering rubric, and lifecycle map](01-ai-inventory/README.md) | Inventorying AI systems, rating their risk, and locating where risk enters | Finished |
+| 2 | Impact assessment and risk register | Assessing and prioritizing AI risk | In progress |
 | 3 | Third-party AI vendor risk assessment | Due diligence on a vendor tool that handles patient data | Planned |
 | 4 | Controls crosswalk | Turning regulation (HIPAA, NIST AI RMF, ISO/IEC 42001) into testable controls | Planned |
 | 5 | AI governance implementation plan | Running a governance rollout as a project | Planned |
