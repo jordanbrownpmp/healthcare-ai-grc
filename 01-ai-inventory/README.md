@@ -20,10 +20,10 @@ No one has a single view of what these systems do, what data they touch, who rev
 Tallowmere is a private Maryland health system that participates in Medicare, so Section 1557 and Maryland's all-party consent law apply. Each rating also depends on how the system is actually used, for example who reviews which outputs. These facts are listed in the rubric's scenario assumptions. If one changes, the rating may change.
 
 ## Method
-1. Inventory each system: owner, purpose, data, the decision it supports, who acts on it, whether a person reviews it, and how it fails.
-2. Rate each system Low, Medium or High on five criteria: clinical impact, autonomy, vulnerability of the people affected, reversibility and regulatory exposure. Its tier is its highest rating, so one serious risk can't be averaged away.
-3. Test the rubric on two lower-risk systems (an operating room scheduler and a supply forecaster) to check that it separates systems rather than rating everything High.
-4. Write a one-line rationale for every rating, so another reviewer can check it.
+1. Inventory each system: its type, owner, purpose, data, the decision it supports, who acts on it, whether a person reviews it, the laws that apply, and how it fails.
+2. Rate each system Low, Medium or High on five criteria: clinical impact, autonomy, vulnerability of the people affected, reversibility and regulatory exposure. A system's tier is its highest rating, so one serious risk can't be averaged away.
+3. Justify every rating with a one-line rationale for transparency.
+4. Map the highest-risk system Tallowmere builds itself, the readmission model, through its lifecycle, to find where risk enters and which controls would catch it.
 
 ## Framework alignment
 
