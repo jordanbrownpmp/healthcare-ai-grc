@@ -33,11 +33,13 @@ Each criterion is anchored to an existing framework, and the binding laws are ke
 - Reversibility: Canada's Algorithmic Impact Assessment and AHRQ's harm scale
 - Regulatory exposure: HIPAA, Section 1557, FDA clinical decision support guidance, 42 CFR Part 2, Maryland's Wiretap Act and Title VII, with OMB M-25-21 and the EU AI Act as benchmarks only
 
-## What I produced
+## What I produced and found
 
-- [inventory.csv](inventory.csv): for each AI system, I documented its source, owner, purpose, data used, whether it handles protected health information (PHI), the decision it supports, who acts on it, human review, who is affected, main failure mode and a risk tier with reasoning.
-- tiering-rubric.md: the rubric, the test set, and a rationale for every rating.
-- Lifecycle map of the readmission model *(coming soon)*
+- [inventory.csv](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/01-ai-inventory/inventory.csv): for each AI system, I documented its type, source, owner, purpose, data used, whether it handles protected health information (PHI), the decision it supports, who acts on it, human review, who is affected, applicable requirements, main failure mode, and its risk tier with the criteria that set it.
+- [tiering-rubric.md](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/01-ai-inventory/tiering-rubric.md): the rubric, the test set, and a rationale for every rating.
+- [lifecycle-map.md](lifecycle-map.md): the readmission model followed through nine stages based on NIST's AI lifecycle, with where risk enters, who it reaches, and preventive and detective controls at each stage.
+
+What I found: four of the six inventory systems rate High, but for different reasons. The reason, not the tier, determines the fix. The readmission model and the resume screener are High mainly because the people they miss are never reviewed. The scribe is High because note errors can cause serious harm and recording patients requires every party's consent. The chatbot is High on every criterion because it routes people who may be in crisis, with no human review after hours, so a wrong route can cause lasting harm. The two test systems rated Medium and Low because they don't make clinical decisions and their outputs are reviewed before anyone acts on them; the operating room scheduler is Medium only because patients can't see why their surgery is delayed. That spread shows the rubric separates systems.
 
 ## What I added beyond the standard approach
 
