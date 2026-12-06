@@ -62,6 +62,11 @@ What I found: four of the six inventory systems rate High, but for different rea
 
 ## Sources
 
-Frameworks and laws are linked in the rubric's framework anchors and regulatory exposure sources. Evidence cited: Obermeyer et al., 2019 (racial bias in a care-management algorithm); Williams et al., 2015 (reliability of the AHRQ harm scales).
+Full source lists are in each file. Key sources:
+
+- IMDRF, Software as a Medical Device risk categorization framework (N12, 2014; N81, 2025): the basis for rating clinical impact.
+- National Institute of Standards and Technology (2023), AI Risk Management Framework (AI RMF 1.0), Figure 2: the lifecycle stages in the lifecycle map.
+- Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. Science, 366(6464), 447–453: evidence for the vulnerability rule and the lifecycle map's label choice risk.
+- Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). Diabetes 130-US Hospitals for Years 1999–2008 [Dataset]. UCI Machine Learning Repository: the stand-in training data for the lifecycle map.
 
 *Educational work, not an assurance opinion.*
