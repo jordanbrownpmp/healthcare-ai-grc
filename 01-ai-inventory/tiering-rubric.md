@@ -26,7 +26,7 @@ Vulnerability rule: if the people affected include groups for whom there is evid
 
 Legal obligations apply regardless of tier: for example, Section 1557's ban on discrimination through patient care decision support tools (§ 92.210(a)) does not wait for a High rating. Each system's business owner proposes its ratings; the AI governance committee approves the tier and hears challenges.
 
-## Test set
+## Ratings
 
 | System | Clinical impact | Autonomy | Vulnerability | Reversibility | Regulatory | Tier | Criteria that set the tier |
 | --- | --- | --- | --- | --- | --- | --- | --- |
