@@ -1,6 +1,6 @@
 ## AI Inventory
 
-*Tallowmere Health is a fictional organization. All data is synthetic or public.*
+*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 6th, 2026*
 
 ## The problem
 
