@@ -40,7 +40,7 @@ Legal obligations apply regardless of tier: for example, Section 1557's ban on d
 ## Scenario assumptions
 
 - Tallowmere: a private Maryland health system that receives federal funding such as Medicare, which makes it a Section 1557 covered entity.
-- Readmission risk model: care managers review only the patients it flags; nobody reviews the patients it doesn't flag.
+- Readmission risk model: care managers review only the patients it flags; nobody reviews the patients it doesn't flag. The lifecycle map uses a public dataset of patients with diabetes as a stand-in for its training data.
 - Ambient AI scribe: clinicians sign every note but usually skim it, and Tallowmere doesn't routinely audit notes.
 - Behavioral health intake chatbot: staff review its recommendations during business hours only. Whether it receives records from a substance use disorder program is undecided; that decides whether 42 CFR Part 2 applies.
 - Resume-screening tool: recruiters review only the top-ranked applicants.
