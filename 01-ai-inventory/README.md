@@ -1,4 +1,4 @@
-## AI Inventory
+## AI Inventory, Tiering Rubric, and Lifecycle Map
 
 *Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 6th, 2026*
 
@@ -34,6 +34,7 @@ Each criterion is anchored to an existing framework, and the binding laws are ke
 - Vulnerability: Section 1557's protected characteristics
 - Reversibility: Canada's Algorithmic Impact Assessment and AHRQ's harm scale
 - Regulatory exposure: HIPAA, Section 1557, FDA clinical decision support guidance, 42 CFR Part 2, Maryland's Wiretap Act and Title VII, with OMB M-25-21 and the EU AI Act as benchmarks only
+- Lifecycle: NIST AI Risk Management Framework, AI lifecycle (Figure 2)
 
 ## What I produced and found
 
@@ -62,7 +63,7 @@ What I found: four of the six inventory systems rate High, but for different rea
 
 ## Sources
 
-Full source lists are in each file. Key sources:
+Full source lists are in each file: the rubric's [framework anchors](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/01-ai-inventory/tiering-rubric.md#framework-anchors) and [regulatory exposure sources](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/01-ai-inventory/tiering-rubric.md#regulatory-exposure-sources), and the [lifecycle map's sources](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/01-ai-inventory/lifecycle-map.md#sources). Key sources:
 
 - IMDRF, Software as a Medical Device risk categorization framework (N12, 2014; N81, 2025): the basis for rating clinical impact.
 - National Institute of Standards and Technology (2023), AI Risk Management Framework (AI RMF 1.0), Figure 2: the lifecycle stages in the lifecycle map.
