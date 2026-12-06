@@ -8,13 +8,13 @@ My path here runs through federal grant compliance, where I learned that federal
 
 ## About Tallowmere Health (fictional)
 
-Tallowmere Health is a fictional regional health system of about 1,200 staff, with hospital, primary care and behavioral health services. Like many health systems, it is adopting AI tools faster than it can govern them. Each artifact below takes on one part of that problem.
+Tallowmere Health is a fictional regional health system in Maryland, of about 1,200 staff, with hospital, primary care and behavioral health services. It is private and participates in Medicare, so federal health civil rights rules apply to it. Like many health systems, it is adopting AI tools faster than it can govern them. Each artifact below takes on one part of that problem.
 
 ## Artifacts
 
 | # | Artifact | What it shows | Status |
 |---|---|---|---|
-| 1 | [AI inventory, lifecycle map and model card](01-ai-inventory/README.md) | Inventorying AI systems and locating where risk enters | In progress |
+| 1 | [AI inventory, lifecycle map and model card](01-ai-inventory/README.md) | Inventorying AI systems, rating their risk, and locating where risk enters | In progress |
 | 2 | Impact assessment and risk register | Assessing and prioritizing AI risk | Planned |
 | 3 | Third-party AI vendor risk assessment | Due diligence on a vendor tool that handles patient data | Planned |
 | 4 | Controls crosswalk | Turning regulation (HIPAA, NIST AI RMF, ISO/IEC 42001) into testable controls | Planned |
@@ -24,7 +24,7 @@ Tallowmere Health is a fictional regional health system of about 1,200 staff, wi
 
 ## How each artifact is organized
 
-Every folder has its own README covering the problem, what I produced, the frameworks used, the judgment calls I made, and what I would do differently with real data or system access.
+Every folder has its own README covering the problem, the scenario assumptions behind it, my method, the frameworks it aligns with, what I produced and found, what I added beyond the standard approach, its limitations and what would change with real data or system access, sources, and the date it was last checked.
 
 ## How I work
 
