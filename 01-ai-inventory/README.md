@@ -1,4 +1,4 @@
-#AI Inventory
+## AI Inventory
 
 *Tallowmere Health is a fictional organization. All data is synthetic or public.*
 
