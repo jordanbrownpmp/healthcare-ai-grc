@@ -56,4 +56,8 @@ Each criterion is anchored to an existing framework, and the binding laws are ke
 - Request vendor documentation (model cards, validation studies, bias testing results) for the three vendor tools.
 - Check whether any other AI tools are in use without an owner or a record.
 
+## Sources
+
+Frameworks and laws are linked in the rubric's framework anchors and regulatory exposure sources. Evidence cited: Obermeyer et al., 2019 (racial bias in a care-management algorithm); Williams et al., 2015 (reliability of the AHRQ harm scales).
+
 *Educational work, not an assurance opinion.*
