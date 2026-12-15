@@ -1,5 +1,5 @@
 # Impact Assessments, Risk Register, and Decisions
-
+*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 14, 2026*
 ## Problem
 
 Artifact 1 rated four of Tallowmere's six AI systems High: the readmission risk model, the ambient AI scribe, the behavioral health intake chatbot, and the resume-screening tool. The tiering rubric requires a full impact assessment and a risk register entry for every High system, and an assessment within 90 days for a system already in use. A tier says how risky a system is. It doesn't say what could go wrong, how likely it is, who it would hurt, or what Tallowmere should do about it.
