@@ -1,6 +1,6 @@
 ## AI Inventory, Tiering Rubric, and Lifecycle Map
 
-*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 6, 2026*
+*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 19, 2026*
 
 ## The problem
 
@@ -56,7 +56,6 @@ What I found: four of the six inventory systems rate High, but for different rea
 - Reversibility combines permanence, severity and detection, so it pushes systems to High more often than the other criteria.
 - The vulnerability rule, which raises the rating for groups with documented unequal outcomes, didn't change any rating here and is untested.
 - I come from healthcare programs and grants, not clinical practice. The clinical ratings need a clinician's review.
-- Some sources are still marked "to verify" in the rubric.
 - Interview each system's business owner to confirm actual system utilization.
 - Request vendor documentation (model cards, validation studies, bias testing results) for the three vendor tools.
 - Check whether any other AI tools are in use without an owner or a record.
