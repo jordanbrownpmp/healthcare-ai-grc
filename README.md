@@ -4,7 +4,7 @@ Program manager (PMP) moving into healthcare compliance and AI governance. I cre
 
 My path here runs through federal grant compliance, where I learned that federal dollars only reach people when someone builds processes that hold up. I want to bring that expertise to the people with the least say in how AI is built and brought into healthcare, so that innovation includes and supports the least advantaged among us.
 
-**Disclaimer:** Tallowmere Health is a fictional organization. All data is synthetic or public. This is educational work, not an assurance opinion or legal advice.
+**Disclaimer: Tallowmere Health is a fictional organization. All data is synthetic or public. This is educational work, not an assurance opinion or legal advice.**
 
 ## About Tallowmere Health (fictional)
 
