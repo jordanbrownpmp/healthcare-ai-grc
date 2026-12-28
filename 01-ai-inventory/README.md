@@ -2,7 +2,7 @@
 
 *Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 28, 2026*
 
-## The problem
+## Problem
 
 Tallowmere Health (fictional) uses six AI systems across care management, clinical documentation, behavioral health intake, hiring, operating room scheduler, and a supply forecaster:
 
