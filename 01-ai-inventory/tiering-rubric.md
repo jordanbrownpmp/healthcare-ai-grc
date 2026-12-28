@@ -55,7 +55,7 @@ Legal obligations apply regardless of tier: for example, Section 1557's ban on d
 - Autonomy: High. Patients who are not flagged never get reviewed, which means there is a large population that never receives human oversight for the system's decision.
 - Vulnerability: High. Patients who never receive the follow-up care likely do not realize what resources they are not provided access to.
 - Reversibility: High. No routine checkpoint catches a missed flag; it surfaces only if the patient gets sick enough to return, and a preventable readmission is itself serious harm.
-- Regulatory: High. Section 1557 (45 CFR § 92.210) covers patient care decision support tools used in clinical decision-making; a score that decides who gets follow-up care management likely qualifies, so § 92.210(a) bars Tallowmere from discriminating through it. The added duties to identify and reduce that risk (§ 92.210(b)–(c)) are covered by an HHS non-enforcement notice from May 2025; confirm its scope. HIPAA also applies to the patient data it uses. (Assumes Tallowmere receives federal funding such as Medicare, which makes it a covered entity.)
+- Regulatory: High. Section 1557 (45 CFR § 92.210) covers patient care decision support tools used in clinical decision-making; a score that decides who gets follow-up care management likely qualifies, so § 92.210(a) bars Tallowmere from discriminating through it, and § 92.210(b)–(c), in force since May 1, 2025, require reasonable efforts to identify and reduce that risk. HIPAA also applies to the patient data it uses. (Assumes Tallowmere receives federal funding such as Medicare, which makes it a covered entity.)
 
 ### TH-AI-02 Ambient AI scribe
 
@@ -79,7 +79,7 @@ Legal obligations apply regardless of tier: for example, Section 1557's ban on d
 - Autonomy: High. No one is reviewing the resumes that were filtered out, only the ones filtered in.
 - Vulnerability: High. For the candidates filtered out, they have no avenue to address this and no way to know they were filtered out without human review.
 - Reversibility: High. A rejection could in principle be reconsidered, but no routine step ever catches a qualified applicant who was screened out.
-- Regulatory: Medium. Title VII bars hiring practices that produce unequal outcomes by race, sex or other protected traits, even without intent (disparate impact); the ADA and age discrimination law also apply. Federal enforcement has pulled back under Executive Order 14281, but applicants can still sue. No Maryland law found targets AI resume screening (Maryland's law covers facial recognition in interviews), so no AI-specific rule applies. To verify.
+- Regulatory: Medium. Title VII bars hiring practices that produce unequal outcomes by race, sex or other protected traits, even without intent (disparate impact); the ADA and age discrimination law also apply. Executive Order 14281 directs federal agencies to deprioritize disparate-impact enforcement, but it can't change the law, so applicants can still sue. Maryland has no AI-specific hiring rule beyond its 2020 law on facial recognition in interviews (Labor and Employment § 3-717). Its general anti-discrimination law still applies, and in September 2026 the governor directed state agencies to issue guidance on how it covers AI in hiring.
 
 ### TH-AI-05 Operating room scheduling optimizer
 
@@ -120,7 +120,7 @@ Statuses checked December 2026.
 | Law or guidance | What it covers | Status |
 | --- | --- | --- |
 | [HIPAA Privacy Rule (HHS summary)](https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html) | Any use of protected health information | In force |
-| [Section 1557, 45 CFR § 92.210 (current text, eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92) and [OCR's letter on AI](https://hhs.gov/sites/default/files/ocr-dcl-section-1557-artificial-intelligence.pdf) | Duty to identify and mitigate discrimination risk in patient care decision support tools | In force. HHS announced on May 13, 2025 that it would not enforce § 92.210(b)–(c), reportedly tied to its sex-based provisions; the general ban in § 92.210(a) is not on that list. Scope to verify against HHS's notice. |
+| [Section 1557, 45 CFR § 92.210 (current text, eCFR)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92) and [OCR's letter on AI](https://hhs.gov/sites/default/files/ocr-dcl-section-1557-artificial-intelligence.pdf) | Duty to identify and mitigate discrimination risk in patient care decision support tools | In force; § 92.210(b)–(c) since May 1, 2025. The 2026 court ruling that vacated parts of the rule covered gender-identity provisions, not § 92.210. |
 | [FDA Clinical Decision Support Software guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software) | Which clinical decision support software counts as a regulated medical device | Final, January 2026; replaces the 2022 version |
 | [42 CFR Part 2 (HHS)](https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/hipaa-part-2/index.html) | Substance use disorder treatment records | In force |
 | [Maryland Wiretap Act, Courts & Judicial Proceedings § 10-402](https://mgaleg.maryland.gov/2026RS/Statute_Web/gcj/10-402.pdf) | Recording conversations requires consent of all parties | In force; violations are felonies |
