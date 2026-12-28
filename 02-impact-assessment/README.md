@@ -21,12 +21,6 @@ Tallowmere is a private Maryland health system that participates in Medicare. Al
 - HFMEA (VA National Center for Patient Safety): the source of the probability and severity scales and the action threshold of 8.
 - The tiering rubric and lifecycle map from artifact 1: the source of each system's tier and of the readmission model's risks.
 
-## What I added beyond the standard approach
-- I split severity three ways. HFMEA only rates harm to patients, so harm to job applicants and legal exposure would have dropped out. Each risk takes its highest severity, the same rule the tiering rubric uses.
-- I rated probability by how often a failure reaches people at the model's real volume, not by its error rate. An AI model's errors are systematic, so one flaw repeats for everyone it affects.
-- I added privacy harm to the patient severity scale, which HFMEA doesn't cover.
-- I estimated each risk's rating after controls. That separates controls that prevent harm from controls that only catch it later, and shows whether a decision's conditions bring each risk below the action line.
-
 ## What I produced and found
 
 - [Risk scales](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/02-impact-assessment/risk-scales.md): how likely and how severe, on a 1 to 4 scale each.
@@ -34,6 +28,12 @@ Tallowmere is a private Maryland health system that participates in Medicare. Al
 - [Risk register and decisions](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/02-impact-assessment/risk-register-and-decisions.md): 16 risks, their controls, and a decision for each system.
 
 What I found: Tallowmere's four High systems carry more risk than their controls can remove. Thirteen of sixteen risks require action, and five (R1, R5, R10, R12, R15) stay at that level with every control in place, so the organization must accept them in writing to proceed. The vendor review in [artifact 3](https://github.com/jordanbrownpmp/healthcare-ai-grc/blob/main/03-vendor-risk-assessment/findings-and-decision.md) later found the scribe can't block recording yet, so R9 stays at 8 until the vendor adds that step, and is also accepted in writing. Preventive controls can do most of the work. A recording block would cut the scribe's consent risk from 12 to 4, while a monthly note audit cuts note errors only from 12 to 9. Risk concentrates where staff act on a system's output, in Deploy and Use, which accounts for six of the sixteen risks. The resume screener is the only system that should stop immediately. Its disparate impact risk is the highest in the register at 16, and the undesirable outcome is likely occurring now, leaving applicants with no way to find out or appeal.
+
+## What I added beyond the standard approach
+- I split severity three ways. HFMEA only rates harm to patients, so harm to job applicants and legal exposure would have dropped out. Each risk takes its highest severity, the same rule the tiering rubric uses.
+- I rated probability by how often a failure reaches people at the model's real volume, not by its error rate. An AI model's errors are systematic, so one flaw repeats for everyone it affects.
+- I added privacy harm to the patient severity scale, which HFMEA doesn't cover.
+- I estimated each risk's rating after controls. That separates controls that prevent harm from controls that only catch it later, and shows whether a decision's conditions bring each risk below the action line.
 
 ## Limitations and what I would do with real access
 - Ratings after controls are estimates. They should be replaced with observed ratings once the controls have run.
