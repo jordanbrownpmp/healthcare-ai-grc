@@ -39,7 +39,7 @@ What I found: Tallowmere's four High systems carry more risk than their controls
 - Ratings after controls are estimates. They should be replaced with observed ratings once the controls have run.
 - The probability and severity ratings are my judgment. In a real health system, consensus would require input from various departments at Tallowmere, such as Clinicians, HR, and Legal.
 - Only the readmission model has a full lifecycle map. The other three systems' risks come from the inventory and rubric, so their lists are likely incomplete.
-- The vendor tools were assessed without vendor documentation, such as error rates and bias testing. Artifact 3 will address this.
+- The vendor tools were assessed without vendor documentation, such as error rates and bias testing. Artifact 3 will address this. Artifact 3 runs that review for the scribe's vendor, and its findings revise R9.
 - Whether 42 CFR Part 2 applies to the chatbot is still open.
 - With real access, I would compare past selection rates by group for the resume screener, check past readmissions by group, and confirm each rating with the system's business owner.
 
