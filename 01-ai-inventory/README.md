@@ -1,6 +1,6 @@
 ## AI Inventory, Tiering Rubric, and Lifecycle Map
 
-*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 19, 2026*
+*Tallowmere Health is a fictional organization. All data is synthetic or public. Last checked December 28, 2026*
 
 ## The problem
 
